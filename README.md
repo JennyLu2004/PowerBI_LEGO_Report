@@ -6,9 +6,9 @@ A simple and interactive Power BI dashboard created to browse and search through
 
 ## Dashboard Preview
 
-![LEGO Dashboard Preview](https://github.com/user-attachments/assets/a5b1ae79-e181-4b86-9db7-26a5cb4fcf22)
+![LEGO Dashboard Preview](https://github.com/user-attachments/assets/919c2849-6c9e-4bbb-b183-5ef3748b0f24)
 
-*Note: Since hosting on Power BI Service requires a paid account, this preview shows how the dashboard works. To try it out yourself, download `LEGO_report.pbix` and open it in Power BI Desktop.*
+Note: Since hosting on Power BI Service requires a paid account, this preview shows how the dashboard works. To try it out yourself, download LEGO_report.pbix and open it in Power BI Desktop.
 
 ---
 
@@ -21,10 +21,10 @@ A simple and interactive Power BI dashboard created to browse and search through
 
 ## Example Use Case
 
-Imagine someone looking for a LEGO set for a 12-year-old who loves Star Wars, but they want to stay within a budget:
+Imagine someone looking for a LEGO set for a 7-year-old who loves City sets, with a maximum budget of $100:
 
-1. **Filter:** Select **Star Wars** for Theme and **10 to 17** for Age Range.
-2. **Browse:** The list updates instantly to show all matching sets with their prices and piece counts.
-3. **View Details:** Clicking on a set like the *Super Star Destroyer* immediately brings up its picture on the right side along with its price ($399.99), piece count, and age recommendation.
+1. **Filter:** Select **Modern day** for Theme Group, **City** for Theme, **5 to 9** for Age Range, and set the price filter to **$100**.
+2. **Browse:** The list updates instantly to show all matching sets alongside summary stats like total sets found (429), average pieces (314), and average price ($44).
+3. **View Details:** Clicking on a set like **Helicopter Surveillance** immediately brings up its picture on the right side along with its exact price ($74.99), release year (2014), piece count (528), and age recommendation (5).
 
 Instead of scrolling through huge spreadsheets or opening dozens of browser tabs, this dashboard makes finding and previewing LEGO sets quick and easy.
