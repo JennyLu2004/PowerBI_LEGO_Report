@@ -6,7 +6,7 @@ A simple and interactive Power BI dashboard created to browse and search through
 
 ## Dashboard Preview
 
-![LEGO Dashboard Preview](./Screenshot_2026-07-20_223510.png)
+![LEGO Dashboard Preview](https://github.com/user-attachments/assets/a5b1ae79-e181-4b86-9db7-26a5cb4fcf22)
 
 *Note: Since hosting on Power BI Service requires a paid account, this preview shows how the dashboard works. To try it out yourself, download `LEGO_report.pbix` and open it in Power BI Desktop.*
 
